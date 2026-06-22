@@ -134,10 +134,14 @@ useEffect(() => {
 
   lastPositionRef.current = key;
 
+  const position = geolocation.position;
+
+  if (!position) return;
+
   window.setTimeout(() => {
     onChange({
-      latitude: geolocation.position.latitude,
-      longitude: geolocation.position.longitude,
+      latitude: position.latitude,
+      longitude: position.longitude,
       radius,
     });
   }, 0);

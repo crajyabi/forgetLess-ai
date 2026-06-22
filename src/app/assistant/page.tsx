@@ -78,10 +78,13 @@ export default function AssistantPage() {
       setAnswer("Failed to contact AI assistant.");
     }
 
-    if (nextQuestion.toLowerCase().includes("prioritize") || nextQuestion.toLowerCase().includes("suggest")) {
+    if (
+      nextQuestion.toLowerCase().includes("prioritize") ||
+      nextQuestion.toLowerCase().includes("suggest")
+    ) {
       notifyUser({
         title: "AI suggestion",
-        body: response.split("\n")[0] || "Memory assistant response ready",
+        body: answer.split("\n")[0] || "Memory assistant response ready",
         category: "AI Suggestion",
         dedupeKey: `assistant:${Date.now()}`,
       });
