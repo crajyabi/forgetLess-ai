@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ForgetLess AI icon">
+  <rect width="512" height="512" rx="112" fill="#050505"/>
+  <path d="M150 266c0-68 48-122 113-122 57 0 99 39 99 92 0 45-32 78-77 78h-51v54h-84V266Z" fill="#67e8f9"/>
+  <path d="M234 240h47c17 0 29-12 29-30 0-21-17-36-42-36-34 0-58 28-58 69v13h24v-16Z" fill="#050505"/>
+  <circle cx="351" cy="350" r="48" fill="#a78bfa"/>
+  <path d="M338 350l10 11 23-28" fill="none" stroke="#050505" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
